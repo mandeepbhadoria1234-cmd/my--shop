@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Teacher Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="box">
+<h2>Teacher Dashboard</h2>
+
+<input id="title" placeholder="Assignment title">
+<input id="subject" placeholder="Subject">
+<input type="date" id="deadline">
+<select id="student">
+<option value="">Select Student</option>
+<script>
+for(let i=1;i<=40;i++){
+document.write(`<option>student${String(i).padStart(2,"0")}</option>`);
+}
+</script>
+</select>
+<button onclick="addTask()">Add Assignment</button>
+
+<canvas id="chart"></canvas>
+<div id="tasks"></div>
+<button onclick="logout()">Logout</button>
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
